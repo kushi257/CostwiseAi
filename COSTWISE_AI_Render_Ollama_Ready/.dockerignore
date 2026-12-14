@@ -1,0 +1,11 @@
+.git
+.venv
+__pycache__
+.pytest_cache
+*.py[cod]
+.env
+data/assistant.sqlite3*
+data/chroma
+data/embedding_models
+data/evaluation_*.sqlite3*
+data/evaluation_chroma
